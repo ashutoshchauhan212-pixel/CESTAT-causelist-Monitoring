@@ -334,8 +334,8 @@ mark.kw-hit {{
 
   <section id="matches-section" aria-label="Matched Cases">
     <div class="section-head">
-      <h2>Matched Causelist PDFs</h2>
-      <p class="section-sub">Click any <strong>p. N ↗</strong> badge to open the PDF directly at that page.</p>
+      <h2>Matched Causelist PDFs &amp; Anti-Dumping Bench PDFs</h2>
+      <p class="section-sub">Anti-dumping bench PDFs are saved with the report; use <strong>Download PDF</strong> to keep a copy. Click any <strong>p. N ↗</strong> badge to open a match at that page.</p>
     </div>
     <div class="matches-grid" id="matches-feed">
       {matches_feed_html}
