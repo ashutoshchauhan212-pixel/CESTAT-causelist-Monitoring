@@ -55,7 +55,6 @@ class PdfRecord:
     pages: int = 0
     text_status: str = "not_processed"
     matches: list[dict[str, Any]] = field(default_factory=list)
-    download_path: str = ""
 
 
 @dataclass
@@ -341,19 +340,7 @@ class CestatClient:
             return SearchResult(requested.strftime(DATE_FORMAT), bench, "failed", error=message)
 
 
-def is_anti_dumping_bench(record: PdfRecord | dict[str, Any]) -> bool:
-    """Identify anti-dumping benches using CESTAT's bench-type label."""
-    bench_type = record.bench_type if isinstance(record, PdfRecord) else str(record.get("bench_type", ""))
-    return bool(re.search(r"anti[\s-]*dumping", bench_type, re.IGNORECASE))
-
-
-def extract_and_match(
-    record: PdfRecord,
-    keywords: list[str],
-    exclusions: list[str],
-    client: CestatClient,
-    download_dir: Path | None = None,
-) -> PdfRecord:
+def extract_and_match(record: PdfRecord, keywords: list[str], exclusions: list[str], client: CestatClient) -> PdfRecord:
     try:
         session = requests.Session()
         session.headers.update({
@@ -366,18 +353,6 @@ def extract_and_match(
 
         if not content.startswith(b"%PDF-"):
             raise MonitorError("CESTAT returned non-PDF content")
-
-        # Save the original PDF for each anti-dumping bench result so it can
-        # be served directly from the generated GitHub Pages report.
-        if is_anti_dumping_bench(record) and download_dir is not None:
-            safe_bench = re.sub(r"[^A-Za-z0-9_-]+", "_", record.bench).strip("_") or "BENCH"
-            date_part = parse_report_date(record.date).strftime("%Y-%m-%d")
-            filename = f"{date_part}_{safe_bench}_PDF-{record.pdf_id}.pdf"
-            download_dir.mkdir(parents=True, exist_ok=True)
-            destination = download_dir / filename
-            destination.write_bytes(content)
-            record.download_path = f"anti-dumping-pdfs/{filename}"
-            logging.info("Saved anti-dumping bench PDF %s to %s", record.pdf_id, destination)
 
         reader = PdfReader(io.BytesIO(content))
         record.pages = len(reader.pages)
@@ -472,7 +447,6 @@ def reset_pdf_for_retry(record: PdfRecord) -> None:
     record.pages = 0
     record.text_status = "not_processed"
     record.matches.clear()
-    record.download_path = ""
 
 
 def _badge(label: str, kind: str) -> str:
@@ -651,17 +625,10 @@ def _render_matches_feed(payload: dict[str, Any]) -> str:
         superseded_map = _find_superseded_pdf_ids(result)
         for pdf in result.get("pdfs", []):
             matches = pdf.get("matches", [])
-            anti_dumping = is_anti_dumping_bench(pdf)
-            if not matches and not anti_dumping:
+            if not matches:
                 continue
             pdf_id = pdf.get("pdf_id", "")
             pdf_url = pdf.get("url", "")
-            download_path = pdf.get("download_path", "")
-            download_link = (
-                f'<a class="pdf-btn pdf-download-btn" href="{html.escape(download_path)}" download>Download PDF {html.escape(pdf_id)} ↓</a>'
-                if download_path else
-                f'<a class="pdf-btn" href="{html.escape(pdf_url)}" target="_blank" rel="noopener noreferrer">Open original PDF {html.escape(pdf_id)} ↗</a>'
-            )
             bench_type = (pdf.get("bench_type") or "").strip()
             type_label = _friendly_label(pdf.get("result_type", ""))
             uploaded = format_ist_datetime(pdf.get("uploaded_at"))
@@ -700,14 +667,13 @@ def _render_matches_feed(payload: dict[str, Any]) -> str:
                 f'{superseded_badge}'
                 f'</div>'
                 f'<div class="match-card-meta">'
-                f'{download_link}'
+                f'<a class="pdf-btn" href="{html.escape(pdf_url)}" target="_blank" rel="noopener noreferrer">Open PDF {html.escape(pdf_id)} ↗</a>'
                 f'<span class="meta-item">{pages} pg{"s" if pages != 1 else ""}</span>'
                 f'<span class="meta-item mono" title="Uploaded timestamp (IST)">Uploaded: {html.escape(uploaded)}</span>'
                 f'</div>'
                 f'</div>'
-                + (f'<p class="anti-dumping-note">Anti-dumping bench PDF — preserved in this report.</p>' if anti_dumping else "")
-                + (f'<ul class="match-list feed-match-list">{match_items}</ul>' if match_items else '<p class="empty-note">Anti-dumping bench identified; no keyword hit was required.</p>')
-                + f'</article>'
+                f'<ul class="match-list feed-match-list">{match_items}</ul>'
+                f'</article>'
             )
     if not cards:
         return '<div class="empty-feed">No keyword matches found across any bench in this 7-day window.</div>'
@@ -740,7 +706,7 @@ def _render_pdf_detail_rows(result: dict[str, Any]) -> str:
         rows.append(
             f'<tr class="{row_class}" data-has-matches="{1 if has_matches else 0}" data-has-failures="{1 if has_failures else 0}" data-keywords="{html.escape(kw_attr)}">'
             f'<td class="col-expand"><button type="button" class="expand-btn child-expand" aria-expanded="false" aria-label="Show match details" {"disabled" if not has_matches else ""}><span class="chev" aria-hidden="true"></span></button></td>'
-            f'<td data-label="PDF"><a class="pdf-link" href="{html.escape(pdf.get("download_path") or pdf["url"])}" {"download" if pdf.get("download_path") else "target=\"_blank\" rel=\"noopener noreferrer\""}>{html.escape(pdf["pdf_id"])} {"↓ Download" if pdf.get("download_path") else "↗"}</a>{superseded_note}</td>'
+            f'<td data-label="PDF"><a class="pdf-link" href="{html.escape(pdf["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(pdf["pdf_id"])} ↗</a>{superseded_note}</td>'
             f'<td data-label="Division"><span class="bench-type-cell">{html.escape(bench_type)}</span></td>'
             f'<td data-label="Type"><span class="type-pill">{html.escape(type_label)}</span></td>'
             f'<td data-label="Uploaded (IST)" class="mono">{html.escape(uploaded)}</td>'
@@ -924,9 +890,8 @@ def run(start: date, keywords: list[str], exclusions: list[str], bench_limit: in
         results[index] = client.search(day, bench)
         time.sleep(REQUEST_PAUSE_SECONDS)
     all_pdfs = [pdf for result in results for pdf in result.pdfs]
-    download_dir = output_dir / "anti-dumping-pdfs"
     for pdf in all_pdfs:
-        extract_and_match(pdf, keywords, exclusions, client, download_dir)
+        extract_and_match(pdf, keywords, exclusions, client)
         time.sleep(REQUEST_PAUSE_SECONDS)
     retryable_pdfs = [pdf for pdf in all_pdfs if should_retry_pdf(pdf)]
     if retryable_pdfs:
@@ -934,7 +899,7 @@ def run(start: date, keywords: list[str], exclusions: list[str], bench_limit: in
     for pdf in retryable_pdfs:
         time.sleep(REQUEST_PAUSE_SECONDS * 2)
         reset_pdf_for_retry(pdf)
-        extract_and_match(pdf, keywords, exclusions, client, download_dir)
+        extract_and_match(pdf, keywords, exclusions, client)
         time.sleep(REQUEST_PAUSE_SECONDS)
     results.sort(key=lambda item: (parse_report_date(item.requested_date), item.bench.name.casefold()))
     payload = {"generated_at": now_ist().isoformat(timespec="seconds"), "start_date": start.strftime(DATE_FORMAT), "end_date": (start + timedelta(days=days - 1)).strftime(DATE_FORMAT), "days": days, "keywords": keywords, "excluded_phrases": exclusions, "benches": [asdict(bench) for bench in benches], "results": [asdict(result) for result in results]}
