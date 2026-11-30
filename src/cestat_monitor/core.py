@@ -740,7 +740,7 @@ def _render_pdf_detail_rows(result: dict[str, Any]) -> str:
         rows.append(
             f'<tr class="{row_class}" data-has-matches="{1 if has_matches else 0}" data-has-failures="{1 if has_failures else 0}" data-keywords="{html.escape(kw_attr)}">'
             f'<td class="col-expand"><button type="button" class="expand-btn child-expand" aria-expanded="false" aria-label="Show match details" {"disabled" if not has_matches else ""}><span class="chev" aria-hidden="true"></span></button></td>'
-            f'<td data-label="PDF"><a class="pdf-link" href="{html.escape(pdf["url"])}" target="_blank" rel="noopener noreferrer">{html.escape(pdf["pdf_id"])} ↗</a>{superseded_note}</td>'
+            f'<td data-label="PDF"><a class="pdf-link" href="{html.escape(pdf.get("download_path") or pdf["url"])}" {"download" if pdf.get("download_path") else "target=\"_blank\" rel=\"noopener noreferrer\""}>{html.escape(pdf["pdf_id"])} {"↓ Download" if pdf.get("download_path") else "↗"}</a>{superseded_note}</td>'
             f'<td data-label="Division"><span class="bench-type-cell">{html.escape(bench_type)}</span></td>'
             f'<td data-label="Type"><span class="type-pill">{html.escape(type_label)}</span></td>'
             f'<td data-label="Uploaded (IST)" class="mono">{html.escape(uploaded)}</td>'
