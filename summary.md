@@ -1,13 +1,13 @@
 # CESTAT keyword report
 
 **Range:** 05-12-2026 to 11-12-2026
-**Generated:** 05-12-2026 04:58:35 IST
+**Generated:** 05-12-2026 18:37:32 IST
 
 ## Summary
 
 - Matching PDFs: **2**
-- PDFs checked: **121**
-- Failed searches: **3**
+- PDFs checked: **117**
+- Failed searches: **1**
 - Failed PDFs: **0**
 
 ## Matches
@@ -19,8 +19,6 @@
 
 ## Failures
 
-- **07-12-2026 ALLAHABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7a07d1d77f50>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **07-12-2026 KOLKATA** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7a07d1fbe360>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **09-12-2026 HYDERABAD** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7a07d1d8b650>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **07-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7a3bf8103320>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 Keywords: Acc, Associated cement, A C C, Acc Ltd., Acc Limited, Ambuja, Orient, Penna Cement, Shree Cement, DGTR, Anti-dumping, Antidumping, Anti dumping, CVD, GMR, Arora Tobacco
