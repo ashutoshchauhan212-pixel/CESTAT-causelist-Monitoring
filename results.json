@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T04:06:57+05:30",
+  "generated_at": "2026-12-06T19:29:13+05:30",
   "start_date": "06-12-2026",
   "end_date": "12-12-2026",
   "days": 7,
@@ -1144,25 +1144,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "09-12-2026",
-          "bench": "AHMEDABAD",
-          "bench_id": "124438",
-          "pdf_id": "113410",
-          "url": "https://cestat.gov.in/openfilec/124438/113410",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 17:23:50",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdfa104c50>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "09-12-2026",
@@ -1252,40 +1236,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "09-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113371",
-          "url": "https://cestat.gov.in/openfilec/104044/113371",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:25:44",
-          "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "09-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113374",
-          "url": "https://cestat.gov.in/openfilec/104044/113374",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:26:40",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdf98406b0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "09-12-2026",
@@ -1741,40 +1694,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "10-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113375",
-          "url": "https://cestat.gov.in/openfilec/104044/113375",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:26:45",
-          "bench_type": "SINGLE MEMBER (SM)",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        },
-        {
-          "date": "10-12-2026",
-          "bench": "CHANDIGARH",
-          "bench_id": "104044",
-          "pdf_id": "113376",
-          "url": "https://cestat.gov.in/openfilec/104044/113376",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-03 16:27:06",
-          "bench_type": "CENTRAL REGISTRY",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 1,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdfa0d5bb0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "10-12-2026",
@@ -2571,9 +2493,9 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdf95a6930>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "12-12-2026",
@@ -2591,9 +2513,9 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdf95a7e60>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "12-12-2026",
@@ -2621,9 +2543,9 @@
         "value": "119315",
         "name": "KOLKATA"
       },
-      "status": "success_empty",
+      "status": "failed",
       "pdfs": [],
-      "error": ""
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x71cdf9e87230>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "12-12-2026",
