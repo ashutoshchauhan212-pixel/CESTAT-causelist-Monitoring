@@ -1,61 +1,32 @@
 {
-
   "keywords": [
-
     "Acc",
-
     "Associated cement",
-
     "A C C",
-
     "Acc Ltd.",
-
     "Acc Limited",
-
     "Ambuja",
-
     "Orient",
-
     "Penna Cement",
-
     "Shree Cement",
-
     "DGTR",
-
     "Anti-dumping",
-    
     "Antidumping",
-    
     "Anti dumping",
-
     "CVD",
-
     "GMR",
-    
-    "Arora Tobacco"
-
+    "Arora Tobacco",
+    "VARSED"
   ],
-
   "excluded_phrases": [
-
     "ACC IMPORT",
-
     "ACC EXPORT",
-
     "CC ACC",
-
     "CUSTOMS ACC",
-
     "AIR CARGO COMPLEX",
-
     "accounts",
-    
     "ACC & EXPORT",
-
     "ACC EXPORT",
-
     "ACC MUMBAI"
-
   ]
-
 }
