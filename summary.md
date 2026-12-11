@@ -1,21 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 11-12-2026 to 17-12-2026
-**Generated:** 11-12-2026 13:25:17 IST
+**Range:** 12-12-2026 to 18-12-2026
+**Generated:** 12-12-2026 01:50:37 IST
 
 ## Summary
 
-- Matching PDFs: **9**
-- PDFs checked: **125**
+- Matching PDFs: **8**
+- PDFs checked: **118**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **11-12-2026 DELHI** (CENTRAL REGISTRY) · PDF [113331](https://cestat.gov.in/openfilec/107079/113331#page=2) · Shree Cement
-  page 2: HPUR OM.P. AGARWAL & CO, C.A caopagrwal@gmail.com (E-FILED, PROOF OF RECEIPT) 10. 52155/2026 ST M/s Shree Cement Limited COMMISSIONER OF CENTRAL GST & CENTRAL E
-- **11-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113381](https://cestat.gov.in/openfilec/107079/113381#page=1) · VARSED
-  page 1:  DEHRADUN LASA LEGAL ASSOCIATES /DR skm@lasalegal.com ST/52058/2022 REGULAR MATTERS 2 ST/52263/2019 VARSED DETECTIVE & SECURITIES PVT LTD PRINCIPAL COMMISSIONER
 - **14-12-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113589](https://cestat.gov.in/openfilec/107079/113589#page=1) · Acc
   page 1: LHI LA TAX ASSOCIATES./DR info@gstcustoms.com 5 C/50316/2026 Kailash Chand COMMISSIONER OF CUS TOMS ACC EXPORTS-NE W DELHI REENA RAWAT ADV/DR consultreena@gmail
 - **14-12-2026 MUMBAI** (CUSTOM (DB)) · PDF [113703](https://cestat.gov.in/openfilec/127482/113703#page=1) · Shree Cement
@@ -30,5 +26,7 @@
   page 1: Cochin-cus M. BALAGOPAL/DR advbalagopal@gmail.com 6 C/20372/2022 Commissioner Of Custom s Airport & Acc, Bangalor e Poppy S Knitwear Pvt Ltd. DR/Swami Associate
 - **17-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113728](https://cestat.gov.in/openfilec/127482/113728#page=1) · Acc
   page 1: ation Diary No: 878632026 In Appeal Diary No: 87260202 4 C C.C.-MUMBAI-AIR CARGO IMPORT legalimport-acc@gov.in CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED tradec
+- **18-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113608](https://cestat.gov.in/openfilec/129525/113608#page=3) · Acc
+  page 3: abyantony64@gmail.com 19 C/20750/2023 S A Electroquip Private Ltd Commissioner Of Customs Airport & Acc, Bangalore G.B.ESWARAPPA/DR meruconsultantsgbe@gmail.com
 
 Keywords: Acc, Associated cement, A C C, Acc Ltd., Acc Limited, Ambuja, Orient, Penna Cement, Shree Cement, DGTR, Anti-dumping, Antidumping, Anti dumping, CVD, GMR, Arora Tobacco, VARSED
