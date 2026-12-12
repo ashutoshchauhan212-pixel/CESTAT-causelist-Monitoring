@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T01:50:37+05:30",
+  "generated_at": "2026-12-12T14:06:20+05:30",
   "start_date": "12-12-2026",
   "end_date": "18-12-2026",
   "days": 7,
@@ -1738,25 +1738,9 @@
         "value": "109120",
         "name": "ALLAHABAD"
       },
-      "status": "success_with_links",
-      "pdfs": [
-        {
-          "date": "17-12-2026",
-          "bench": "ALLAHABAD",
-          "bench_id": "109120",
-          "pdf_id": "113669",
-          "url": "https://cestat.gov.in/openfilec/109120/113669",
-          "result_type": "regular",
-          "uploaded_at": "2026-12-10 16:26:38",
-          "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
-          "error": "",
-          "pages": 2,
-          "text_status": "text_extracted",
-          "matches": []
-        }
-      ],
-      "error": ""
+      "status": "failed",
+      "pdfs": [],
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7b7e70e9ae70>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "17-12-2026",
