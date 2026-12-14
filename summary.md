@@ -1,23 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 14-12-2026 to 20-12-2026
-**Generated:** 14-12-2026 12:06:30 IST
+**Range:** 15-12-2026 to 21-12-2026
+**Generated:** 15-12-2026 02:14:56 IST
 
 ## Summary
 
-- Matching PDFs: **8**
-- PDFs checked: **108**
-- Failed searches: **2**
-- Failed PDFs: **0**
+- Matching PDFs: **4**
+- PDFs checked: **103**
+- Failed searches: **0**
+- Failed PDFs: **3**
 
 ## Matches
 
-- **14-12-2026 DELHI** (SINGLE MEMBER (SM)) · PDF [113589](https://cestat.gov.in/openfilec/107079/113589#page=1) · Acc
-  page 1: LHI LA TAX ASSOCIATES./DR info@gstcustoms.com 5 C/50316/2026 Kailash Chand COMMISSIONER OF CUS TOMS ACC EXPORTS-NE W DELHI REENA RAWAT ADV/DR consultreena@gmail
-- **14-12-2026 MUMBAI** (CUSTOM (DB)) · PDF [113703](https://cestat.gov.in/openfilec/127482/113703#page=1) · Shree Cement
-  page 1:  COMMISSIONER OF CENTRAL EXCISE,MUMBAI-IV JHAMMAN SINGH/DR jhammansingh@hotmail.com 11 C/85453/2017 SHREE CEMENT LTD CC (IMPORT-I ) MUMBAI P.R.Associates,Advoca
-- **14-12-2026 MUMBAI** (EXCISE (DB)) · PDF [113708](https://cestat.gov.in/openfilec/127482/113708#page=2) · Acc
-  page 2:  PAINTS LTD COMMISSIONER CE & ST(LTU) MUMBAI V.Laxmikumaran/DR lsbom@lakshmisri.com 23 E/86391/2016 ACC LTD COMMISSIONER CE & ST(LTU) MUMBAI IP/DR 24 E/85355/20
 - **15-12-2026 HYDERABAD** (DIVISION BENCH) · PDF [113624](https://cestat.gov.in/openfilec/136507/113624#page=2) · GMR
   page 2: rvice Tax- GUNTUR Crane Betel Nut Power Works DR/M V J K KUMAR mvjkkumar@gmail.com 18 ST/20007/2014 Gmr Chattisgarh Energy Ltd VISAKHAPATNAM-CUS No advocate/DR 
 - **16-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113696](https://cestat.gov.in/openfilec/124438/113696#page=1) · Ambuja
@@ -26,12 +20,11 @@
   page 1: Cochin-cus M. BALAGOPAL/DR advbalagopal@gmail.com 6 C/20372/2022 Commissioner Of Custom s Airport & Acc, Bangalor e Poppy S Knitwear Pvt Ltd. DR/Swami Associate
 - **17-12-2026 MUMBAI** (CENTRAL REGISTRY) · PDF [113728](https://cestat.gov.in/openfilec/127482/113728#page=1) · Acc
   page 1: ation Diary No: 878632026 In Appeal Diary No: 87260202 4 C C.C.-MUMBAI-AIR CARGO IMPORT legalimport-acc@gov.in CUMMINS TECHNOLOGIES INDIA PRIVATE LIMITED tradec
-- **18-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113608](https://cestat.gov.in/openfilec/129525/113608#page=3) · Acc
-  page 3: abyantony64@gmail.com 19 C/20750/2023 S A Electroquip Private Ltd Commissioner Of Customs Airport & Acc, Bangalore G.B.ESWARAPPA/DR meruconsultantsgbe@gmail.com
 
 ## Failures
 
-- **16-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x791bcbef68a0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
-- **16-12-2026 MUMBAI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x791bcbfd2d80>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **18-12-2026 BANGALORE** PDF 113603: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113603 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x73c350039ca0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **18-12-2026 BANGALORE** PDF 113608: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113608 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x73c34f314b90>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **18-12-2026 BANGALORE** PDF 113613: Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /openfilec/129525/113613 (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x73c35003be00>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 Keywords: Acc, Associated cement, A C C, Acc Ltd., Acc Limited, Ambuja, Orient, Penna Cement, Shree Cement, DGTR, Anti-dumping, Antidumping, Anti dumping, CVD, GMR, Arora Tobacco, VARSED
