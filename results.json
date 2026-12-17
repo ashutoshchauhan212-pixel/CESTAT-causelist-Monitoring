@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T04:49:59+05:30",
+  "generated_at": "2026-12-17T16:17:15+05:30",
   "start_date": "17-12-2026",
   "end_date": "23-12-2026",
   "days": 7,
@@ -1099,9 +1099,25 @@
         "value": "136507",
         "name": "HYDERABAD"
       },
-      "status": "failed",
-      "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x792c45281e20>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "18-12-2026",
+          "bench": "HYDERABAD",
+          "bench_id": "136507",
+          "pdf_id": "113627",
+          "url": "https://cestat.gov.in/openfilec/136507/113627",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-10 15:40:06",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
+      "error": ""
     },
     {
       "requested_date": "18-12-2026",
@@ -1421,8 +1437,39 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "21-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113856",
+          "url": "https://cestat.gov.in/openfilec/129525/113856",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 12:45:26",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "21-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113858",
+          "url": "https://cestat.gov.in/openfilec/129525/113858",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 12:46:06",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1441,8 +1488,39 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "21-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113875",
+          "url": "https://cestat.gov.in/openfilec/133568/113875",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:33:03",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "21-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113880",
+          "url": "https://cestat.gov.in/openfilec/133568/113880",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:39:10",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1451,8 +1529,54 @@
         "value": "107079",
         "name": "DELHI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "21-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113862",
+          "url": "https://cestat.gov.in/openfilec/107079/113862",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 14:23:42",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "21-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113871",
+          "url": "https://cestat.gov.in/openfilec/107079/113871",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:15:36",
+          "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "21-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113884",
+          "url": "https://cestat.gov.in/openfilec/107079/113884",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:48:57",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1511,8 +1635,39 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "22-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113857",
+          "url": "https://cestat.gov.in/openfilec/129525/113857",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 12:45:52",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113859",
+          "url": "https://cestat.gov.in/openfilec/129525/113859",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 12:46:29",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1531,8 +1686,54 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "22-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113876",
+          "url": "https://cestat.gov.in/openfilec/133568/113876",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:33:22",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113879",
+          "url": "https://cestat.gov.in/openfilec/133568/113879",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:37:10",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113881",
+          "url": "https://cestat.gov.in/openfilec/133568/113881",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:39:24",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1541,8 +1742,60 @@
         "value": "107079",
         "name": "DELHI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "22-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113863",
+          "url": "https://cestat.gov.in/openfilec/107079/113863",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 14:23:58",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113872",
+          "url": "https://cestat.gov.in/openfilec/107079/113872",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:15:51",
+          "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113885",
+          "url": "https://cestat.gov.in/openfilec/107079/113885",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:49:08",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "matched",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": [
+            {
+              "keyword": "GMR",
+              "page": 1,
+              "snippet": " CENTRAL EXCISE & CGST-JABALPUR Akshat Shrivastava & Abhijeet Srivastava,Adv/DR 5 ST/51828/2021 JSW GMR CRICKET PVT LTD PRINCIPAL COMMISSIONER, CENTRAL EXCISE & CGST-DELHI SOUTH SPARSH BHARGAVA, ISHITA F"
+            }
+          ]
+        }
+      ],
       "error": ""
     },
     {
@@ -1601,8 +1854,24 @@
         "value": "129525",
         "name": "BANGALORE"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "23-12-2026",
+          "bench": "BANGALORE",
+          "bench_id": "129525",
+          "pdf_id": "113860",
+          "url": "https://cestat.gov.in/openfilec/129525/113860",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 12:46:48",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1621,8 +1890,39 @@
         "value": "133568",
         "name": "CHENNAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "23-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113877",
+          "url": "https://cestat.gov.in/openfilec/133568/113877",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:33:40",
+          "bench_type": "CUSTOM (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "23-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "113882",
+          "url": "https://cestat.gov.in/openfilec/133568/113882",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:39:38",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 2,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1631,8 +1931,54 @@
         "value": "107079",
         "name": "DELHI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "23-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113864",
+          "url": "https://cestat.gov.in/openfilec/107079/113864",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 14:24:16",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "23-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113873",
+          "url": "https://cestat.gov.in/openfilec/107079/113873",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:16:15",
+          "bench_type": "EXCISE (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "23-12-2026",
+          "bench": "DELHI",
+          "bench_id": "107079",
+          "pdf_id": "113886",
+          "url": "https://cestat.gov.in/openfilec/107079/113886",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-17 15:49:19",
+          "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
