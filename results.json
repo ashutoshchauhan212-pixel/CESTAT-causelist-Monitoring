@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T02:08:36+05:30",
+  "generated_at": "2026-12-18T15:50:02+05:30",
   "start_date": "18-12-2026",
   "end_date": "24-12-2026",
   "days": 7,
@@ -813,6 +813,21 @@
           "pages": 3,
           "text_status": "text_extracted",
           "matches": []
+        },
+        {
+          "date": "21-12-2026",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "113950",
+          "url": "https://cestat.gov.in/openfilec/124438/113950",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-18 11:08:42",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
         }
       ],
       "error": ""
@@ -1145,8 +1160,24 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "21-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113944",
+          "url": "https://cestat.gov.in/openfilec/127482/113944",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-18 10:18:18",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1488,8 +1519,24 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "22-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113945",
+          "url": "https://cestat.gov.in/openfilec/127482/113945",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-18 10:18:33",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1825,8 +1872,24 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "23-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113946",
+          "url": "https://cestat.gov.in/openfilec/127482/113946",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-18 10:18:50",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     },
     {
@@ -1864,6 +1927,21 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "24-12-2026",
+          "bench": "AHMEDABAD",
+          "bench_id": "124438",
+          "pdf_id": "113948",
+          "url": "https://cestat.gov.in/openfilec/124438/113948",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-18 10:33:54",
+          "bench_type": "CENTRAL REGISTRY",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 3,
           "text_status": "text_extracted",
           "matches": []
         }
@@ -2102,8 +2180,24 @@
         "value": "127482",
         "name": "MUMBAI"
       },
-      "status": "success_empty",
-      "pdfs": [],
+      "status": "success_with_links",
+      "pdfs": [
+        {
+          "date": "24-12-2026",
+          "bench": "MUMBAI",
+          "bench_id": "127482",
+          "pdf_id": "113947",
+          "url": "https://cestat.gov.in/openfilec/127482/113947",
+          "result_type": "regular",
+          "uploaded_at": "2026-12-18 10:19:07",
+          "bench_type": "SINGLE MEMBER (SM)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        }
+      ],
       "error": ""
     }
   ]

@@ -1,12 +1,12 @@
 # CESTAT keyword report
 
 **Range:** 18-12-2026 to 24-12-2026
-**Generated:** 18-12-2026 02:08:36 IST
+**Generated:** 18-12-2026 15:50:02 IST
 
 ## Summary
 
 - Matching PDFs: **3**
-- PDFs checked: **90**
+- PDFs checked: **96**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
