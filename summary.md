@@ -1,19 +1,17 @@
 # CESTAT keyword report
 
-**Range:** 18-12-2026 to 24-12-2026
-**Generated:** 18-12-2026 15:50:02 IST
+**Range:** 19-12-2026 to 25-12-2026
+**Generated:** 19-12-2026 15:31:40 IST
 
 ## Summary
 
-- Matching PDFs: **3**
-- PDFs checked: **96**
+- Matching PDFs: **2**
+- PDFs checked: **67**
 - Failed searches: **0**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **18-12-2026 BANGALORE** (CUSTOM (DB)) · PDF [113608](https://cestat.gov.in/openfilec/129525/113608#page=3) · Acc
-  page 3: abyantony64@gmail.com 19 C/20750/2023 S A Electroquip Private Ltd Commissioner Of Customs Airport & Acc, Bangalore G.B.ESWARAPPA/DR meruconsultantsgbe@gmail.com
 - **21-12-2026 HYDERABAD** (DIVISION BENCH) · PDF [113898](https://cestat.gov.in/openfilec/136507/113898#page=1) · GMR
   page 1: AKHAPATNAM-CUS Lakshmikumaran & Sridhar an, Hyd/DR cestat.filinghyd@lakshmisri .com 3 ST/20007/2014 Gmr Chattisgarh Energy Ltd VISAKHAPATNAM-CUS No advocate/DR 
 - **22-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113885](https://cestat.gov.in/openfilec/107079/113885#page=1) · GMR
