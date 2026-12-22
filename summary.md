@@ -1,20 +1,22 @@
 # CESTAT keyword report
 
-**Range:** 22-12-2026 to 28-12-2026
-**Generated:** 22-12-2026 16:27:23 IST
+**Range:** 23-12-2026 to 29-12-2026
+**Generated:** 23-12-2026 02:59:35 IST
 
 ## Summary
 
-- Matching PDFs: **2**
-- PDFs checked: **65**
-- Failed searches: **0**
+- Matching PDFs: **0**
+- PDFs checked: **41**
+- Failed searches: **2**
 - Failed PDFs: **0**
 
 ## Matches
 
-- **22-12-2026 AHMEDABAD** (DIVISION BENCH) · PDF [113923](https://cestat.gov.in/openfilec/124438/113923#page=3) · Hindalco
-  page 3: RPRISES Commissioner of CUSTOMS,AHMEDABAD SUDHANSHU BISSA/DR sudhanshu235@gmail.com 25 E/10166/2020 HINDALCO INDUSTRI ES LTD Commissioner of Central Excise and 
-- **22-12-2026 DELHI** (SERVICE TAX (DB)) · PDF [113885](https://cestat.gov.in/openfilec/107079/113885#page=1) · GMR
-  page 1:  CENTRAL EXCISE & CGST-JABALPUR Akshat Shrivastava & Abhijeet Srivastava,Adv/DR 5 ST/51828/2021 JSW GMR CRICKET PVT LTD PRINCIPAL COMMISSIONER, CENTRAL EXCISE &
+No keyword matches in this run.
+
+## Failures
+
+- **25-12-2026 DELHI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f86a48dcb60>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
+- **25-12-2026 MUMBAI** (search): Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f86a5225430>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))
 
 Keywords: Acc, Associated cement, A C C, Acc Ltd., Acc Limited, Ambuja, Orient, Hindalco, Penna Cement, Shree Cement, DGTR, Anti-dumping, Antidumping, Anti dumping, CVD, GMR, Arora Tobacco, VARSED
