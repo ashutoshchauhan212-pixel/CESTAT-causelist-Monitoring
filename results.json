@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T04:19:36+05:30",
+  "generated_at": "2026-12-22T13:54:29+05:30",
   "start_date": "22-12-2026",
   "end_date": "28-12-2026",
   "days": 7,
@@ -11,6 +11,7 @@
     "Acc Limited",
     "Ambuja",
     "Orient",
+    "Hindalco",
     "Penna Cement",
     "Shree Cement",
     "DGTR",
@@ -89,11 +90,22 @@
           "result_type": "regular",
           "uploaded_at": "2026-12-17 17:15:20",
           "bench_type": "DIVISION BENCH",
-          "status": "checked_no_match",
+          "status": "matched",
           "error": "",
           "pages": 3,
           "text_status": "text_extracted",
-          "matches": []
+          "matches": [
+            {
+              "keyword": "Hindalco",
+              "page": 3,
+              "snippet": "RPRISES Commissioner of CUSTOMS,AHMEDABAD SUDHANSHU BISSA/DR sudhanshu235@gmail.com 25 E/10166/2020 HINDALCO INDUSTRI ES LTD Commissioner of Central Excise and Service Tax,V ADODARA-II LAKSHMIKUMARAN & SRIDHA"
+            },
+            {
+              "keyword": "Hindalco",
+              "page": 3,
+              "snippet": "DODARA-II LAKSHMIKUMARAN & SRIDHARAN ADVOCAT ES/DR cestat.filingahd@lakshmisr i.com 26 E/10179/2021 HINDALCO INDUSTRIES LIMITED Commissioner of Central Excise and Service Tax,VADODARA-II LAKSHMIKUMARAN & SRID"
+            }
+          ]
         }
       ],
       "error": ""
@@ -341,6 +353,21 @@
           "url": "https://cestat.gov.in/openfilec/133568/114009",
           "result_type": "supplementary",
           "uploaded_at": "2026-12-21 17:57:14",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "22-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "114019",
+          "url": "https://cestat.gov.in/openfilec/133568/114019",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 11:34:25",
           "bench_type": "DIVISION BENCH",
           "status": "checked_no_match",
           "error": "",
@@ -1144,6 +1171,21 @@
           "result_type": "supplementary",
           "uploaded_at": "2026-12-21 15:53:41",
           "bench_type": "SERVICE TAX (DB)",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "24-12-2026",
+          "bench": "CHENNAI",
+          "bench_id": "133568",
+          "pdf_id": "114026",
+          "url": "https://cestat.gov.in/openfilec/133568/114026",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 12:48:47",
+          "bench_type": "DIVISION BENCH",
           "status": "checked_no_match",
           "error": "",
           "pages": 1,
