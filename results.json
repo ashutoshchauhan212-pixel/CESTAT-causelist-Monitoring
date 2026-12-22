@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:54:29+05:30",
+  "generated_at": "2026-12-22T16:27:23+05:30",
   "start_date": "22-12-2026",
   "end_date": "28-12-2026",
   "days": 7,
@@ -918,6 +918,21 @@
           "status": "checked_no_match",
           "error": "",
           "pages": 3,
+          "text_status": "text_extracted",
+          "matches": []
+        },
+        {
+          "date": "23-12-2026",
+          "bench": "HYDERABAD",
+          "bench_id": "136507",
+          "pdf_id": "114035",
+          "url": "https://cestat.gov.in/openfilec/136507/114035",
+          "result_type": "supplementary",
+          "uploaded_at": "2026-12-22 15:45:41",
+          "bench_type": "DIVISION BENCH",
+          "status": "checked_no_match",
+          "error": "",
+          "pages": 1,
           "text_status": "text_extracted",
           "matches": []
         }
