@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:32:42+05:30",
+  "generated_at": "2026-12-26T16:15:47+05:30",
   "start_date": "26-12-2026",
   "end_date": "01-01-2027",
   "days": 7,
@@ -259,9 +259,9 @@
         "value": "124438",
         "name": "AHMEDABAD"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f4064dd08f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "28-12-2026",
@@ -289,9 +289,9 @@
         "value": "104044",
         "name": "CHANDIGARH"
       },
-      "status": "failed",
+      "status": "success_empty",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f4064dbe660>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": ""
     },
     {
       "requested_date": "28-12-2026",
@@ -341,7 +341,7 @@
       },
       "status": "failed",
       "pdfs": [],
-      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7f4064dd0230>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
+      "error": "Request failed after 4 attempts: HTTPSConnectionPool(host='cestat.gov.in', port=443): Max retries exceeded with url: /viewcauselist (Caused by ConnectTimeoutError(<HTTPSConnection(host='cestat.gov.in', port=443) at 0x7fef8c97e3f0>, 'Connection to cestat.gov.in timed out. (connect timeout=20)'))"
     },
     {
       "requested_date": "29-12-2026",
